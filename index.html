@@ -47,23 +47,19 @@
     border-bottom-color: rgba(201, 168, 76, 0.2);
   }
   .nav-logo {
-    display: flex; flex-direction: column; line-height: 1;
+    display: inline-flex; align-items: center;
+    width: clamp(8.75rem, 14vw, 12.5rem);
+    line-height: 1;
     text-decoration: none;
+    flex-shrink: 0;
   }
-  .nav-logo-name {
-    font-family: var(--serif);
-    font-size: 1.6rem;
-    font-weight: 600;
-    color: var(--gold);
-    letter-spacing: 0.04em;
-  }
-  .nav-logo-tagline {
-    font-size: 0.65rem;
-    font-weight: 300;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: rgba(245,240,232,0.5);
-    margin-top: 2px;
+  .nav-logo-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 3.8rem;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(201,168,76,0.24));
   }
   .nav-links {
     display: flex; align-items: center; gap: 2.5rem;
@@ -675,9 +671,8 @@
 
 <!-- ─── NAVBAR ─── -->
 <nav id="navbar">
-  <a href="#" class="nav-logo">
-    <span class="nav-logo-name">GDBodas</span>
-    <span class="nav-logo-tagline">Eventos Musicales</span>
+  <a href="#" class="nav-logo" aria-label="GDBodas Eventos Musicales">
+    <img src="assets/logoGDBodas.png" alt="GDBodas Eventos Musicales" class="nav-logo-img">
   </a>
   <ul class="nav-links">
     <li><a href="#servicios">Servicios</a></li>
